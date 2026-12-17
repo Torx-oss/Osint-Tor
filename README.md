@@ -3,7 +3,7 @@ Hai, aku Xyntax
 Ini adalah tools osint, kamu bisa mencoba semua fitur disini
 
 #CATATAN
-!Tools ini tidak seakurat tools yang dipakai BIN atau BSSN, kamu bisa upgrade tools ini menjadi lebih canggih
+Osint-Tor merupakan proyek OSINT independen yang masih dalam tahap pengembangan. Kemampuan dan kelengkapan fiturnya belum sebanding dengan platform investigasi profesional yang digunakan oleh institusi seperti BIN dan BSSN. Proyek ini dikembangkan sebagai upaya membangun platform OSINT yang lebih komprehensif.
 
 pakai dengan bijak jika tidak ingin tertangkap {White Hat}
 
