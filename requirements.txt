@@ -1,0 +1,7 @@
+
+beautifulsoup4
+dnspython
+httpx
+pandas
+Pillow
+phonenumbers
