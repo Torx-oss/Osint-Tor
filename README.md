@@ -1,2 +1,8 @@
-# Osint-Tor
-Tools ini dibuat untuk edukasi, data yang didapat memang tidak seakurat itu tapi kamu bisa upgrade ini agar lebih canggih
+Hai, aku Xyntax
+
+Ini adalah tools osint, kamu bisa mencoba semua fitur disini
+
+#CATATAN
+!Tools ini tidak seakurat tools yang dipakai BIN atau BSSN, kamu bisa upgrade tools ini menjadi lebih canggih
+
+pakai dengan bijak jika tidak ingin tertangkap {White Hat}
